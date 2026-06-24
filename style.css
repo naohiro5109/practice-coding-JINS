@@ -1,0 +1,26 @@
+/* reset */
+ul {
+  margin: 0;
+  padding: 0;
+}
+li {
+  list-style: none;
+}
+p {
+  margin: 0;
+}
+a {
+  text-decoration: none;
+}
+
+/* common */
+:root {
+  --padding-vertical: 92px;
+  --padding-horizontal: 48px;
+}
+@media screen and (max-width: 1023px) {
+  :root {
+    --padding-vertical: 60px;
+    --padding-horizontal: 24px;
+  }
+}
