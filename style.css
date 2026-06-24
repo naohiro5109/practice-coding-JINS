@@ -1,4 +1,7 @@
 /* reset */
+body {
+  margin: 0;
+}
 ul {
   margin: 0;
   padding: 0;
@@ -8,13 +11,21 @@ li {
 }
 p {
   margin: 0;
+  font-size: 16.5px;
 }
 a {
+  color: inherit;
   text-decoration: none;
+}
+img {
+  width: 100%;
 }
 
 /* common */
 :root {
+  --white: #fff;
+  --gray: #808080;
+  --black: #000;
   --padding-vertical: 92px;
   --padding-horizontal: 48px;
 }
