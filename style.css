@@ -24,6 +24,7 @@ img {
 /* common */
 :root {
   --white: #fff;
+  --light-gray: #e6e6e6;
   --gray: #808080;
   --black: #000;
   --padding-vertical: 92px;
@@ -34,4 +35,30 @@ img {
     --padding-vertical: 60px;
     --padding-horizontal: 24px;
   }
+}
+section {
+  padding-top: var(--padding-horizontal);
+}
+
+/* component */
+.button {
+  margin-top: 4px;
+  padding: 5px 20px;
+  font-size: 16.5px;
+  background-color: var(--white);
+  border: 1px solid var(--light-gray);
+  border-radius: 50px;
+}
+.button.center {
+  display: flex;
+}
+.h2A a {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 25px;
+}
+.h2A small {
+  font-size: 12.2px;
+  color: var(--gray);
 }
